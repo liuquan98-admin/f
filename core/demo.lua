@@ -23,7 +23,11 @@ end
 ----
 -- 把 new 函数作为模块的构造方法导出
 M.new = new
+<<<<<<< Updated upstream
+---sdfasdf
+=======
 
+>>>>>>> Stashed changes
 -- 导出模块  git add → git commit → git push
 return M
 --
